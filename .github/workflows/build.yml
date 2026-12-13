@@ -133,13 +133,6 @@ jobs:
           # 清理测试文件
           rm -f test_version.go
 
-      - name: Upload snapshot artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: snapshot-build
-          path: dist/
-        if: always()
-
   # 生产发布作业（tag 推送）
   release:
     name: Release with GoReleaser
